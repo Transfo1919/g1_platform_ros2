@@ -1,0 +1,7 @@
+# Geste haut niveau via G1ArmActionClient.ExecuteAction (voir ACTION_MAP)
+string name                # ex: "saluer", "mains_levees"
+---
+bool success
+string status
+---
+string status

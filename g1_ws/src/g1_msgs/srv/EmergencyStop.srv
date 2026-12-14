@@ -1,0 +1,6 @@
+---
+bool stopped_play_motion
+bool stopped_walk
+bool stopped_arm_gesture
+bool stopped_sdk_action
+string hand_gesture_note

@@ -1,0 +1,9 @@
+# Rejoue un fichier .pkl de geste (pipeline TWIST2 existant, play_motion.py)
+string gesture_id        # ex: "video2robt/victory_pose.pkl"
+bool jambes_on            # true = sort du sport mode, robot DOIT etre suspendu
+---
+bool success
+string status             # "termine" / "arrete (emergency_stop)" / "erreur (code N)"
+string output_tail
+---
+string status              # feedback pendant l'execution: "en cours", etc.

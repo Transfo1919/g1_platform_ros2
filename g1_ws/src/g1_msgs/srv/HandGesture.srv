@@ -1,0 +1,5 @@
+string name
+string side          # "" = deux mains, "left" ou "right"
+---
+string status
+string detail

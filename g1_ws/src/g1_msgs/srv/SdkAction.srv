@@ -1,0 +1,5 @@
+# Action predefinie LocoClient (damp, high_stand, wave_hand, ...)
+string action
+---
+bool success
+string status

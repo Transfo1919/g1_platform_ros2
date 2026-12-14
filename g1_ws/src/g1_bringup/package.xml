@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>g1_bringup</name>
+  <version>0.1.0</version>
+  <description>Lance ensemble driver + telemetrie + mains + pont FastAPI</description>
+  <maintainer email="you@example.com">you</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>g1_driver</exec_depend>
+  <exec_depend>g1_telemetry</exec_depend>
+  <exec_depend>g1_hands</exec_depend>
+  <exec_depend>g1_bridge</exec_depend>
+  <exec_depend>g1_camera</exec_depend>
+  <exec_depend>g1_vision</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

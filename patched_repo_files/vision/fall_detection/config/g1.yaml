@@ -1,0 +1,22 @@
+# Unitree G1 EDU robot overrides (Jetson Orin NX, headless)
+# Lancé et supervisé par main.py — voir _supervise(VISION_FALL_SCRIPT, ...)
+camera:
+  backend: ros_topic         # abonnement au topic ROS2 (g1_camera/ugreen_frame_bridge_node)
+  topic: /g1/camera/ugreen/image
+  fps: 4                     # cadence d'inférence : borne la charge GPU (Orin partagé avec face_id + vision_server)
+
+model:
+  filename: best.engine      # TensorRT engine exporté sur le Jetson (scripts/export_tensorrt.py)
+  device: cuda
+
+alert:
+  handler: agent             # écrit /tmp/fall_state.json → consommé par agent/events.py
+  min_fall_frames: 12        # 12 images consécutives "fallen" avant alerte (anti faux positifs)
+  save_image: true           # sauvegarde la frame de la chute (preuve, envoyée par email)
+  save_dir: /home/unitree/g1_agent_interim/vision/Screenshot
+
+display:
+  show_window: false
+
+logging:
+  level: WARNING
